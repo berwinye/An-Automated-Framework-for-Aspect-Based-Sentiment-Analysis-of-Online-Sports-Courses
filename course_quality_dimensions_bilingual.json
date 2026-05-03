@@ -1,0 +1,142 @@
+[
+  {
+    "point_cn": "课程目标与标准清晰性",
+    "point_en": "Course goals and standards clarity",
+    "explanation": "指课程是否清楚说明学习目标、能力要求、评分标准和完成路径。凡是提到“这门课到底要学什么不清楚”“作业要求模糊”“评分标准看不懂”“课程开始前不知道该怎么学”的评论，都属于这一要点。",
+    "references": [
+      "Ramsden, P. (1991) 'A performance indicator of teaching quality in higher education: The Course Experience Questionnaire', Studies in Higher Education, 16(2), pp. 129–150. https://doi.org/10.1080/03075079112331382944.",
+      "Ralston-Berg, P., Buckenmeyer, J., Barczyk, C. and Hixon, E. (2015) 'Students’ perceptions of online course quality: How do they measure up to the research?', Internet Learning Journal, 4(1), pp. 38–55. https://doi.org/10.18278/il.4.1.2.",
+      "杨晓宏, 周海军, 周效章 and 郝照 (2019) '国内在线课程质量认定研究述评', 电化教育研究, 40(6), pp. 50–57."
+    ]
+  },
+  {
+    "point_cn": "课程内容完整性与充分性",
+    "point_en": "Content completeness and adequacy",
+    "explanation": "指课程内容是否充实、覆盖是否完整、知识点是否缺失、材料是否足以支撑学习。评论中如果强调“内容太浅”“缺少关键知识点”“只讲皮毛”“资料不够”“课程框架不完整”，通常归到这一要点。",
+    "references": [
+      "Marsh, H.W. (1982) 'SEEQ: A reliable, valid, and useful instrument for collecting students’ evaluations of university teaching', British Journal of Educational Psychology, 52(1), pp. 77–95. https://doi.org/10.1111/j.2044-8279.1982.tb02505.x.",
+      "闫寒冰 and 段春雨 (2018) '面向学习者感知的在线课程内容质量分析框架', 现代远程教育研究, (5), pp. 95–103.",
+      "黄璐, 裴新宁 and 朱莹希 (2020) '在线课程内容质量评价指标体系新探——基于学习者体验和知识付费的视角', 远程教育杂志, 38(1), pp. 104–112."
+    ]
+  },
+  {
+    "point_cn": "课程内容相关性与实践价值",
+    "point_en": "Content relevance and practical usefulness",
+    "explanation": "指课程内容是否与学习目标、现实应用、考试需求或职业需求相关。凡是评论提到“理论很多但没用”“和实际脱节”“案例很贴近真实场景”“学完能直接用上”，都更适合放在这一要点，而不是放到内容完整性里。",
+    "references": [
+      "Paechter, M. and Maier, B. (2010) 'Online or face-to-face? Students’ experiences and preferences in e-learning', The Internet and Higher Education, 13(4), pp. 292–297. https://doi.org/10.1016/j.iheduc.2010.09.004.",
+      "Trespalacios, J. and Lowenthal, P.R. (2019) 'What do they really like? An investigation of students’ perceptions of their coursework in a fully online educational technology program', Australasian Journal of Educational Technology, 35(5), pp. 60–78. https://doi.org/10.14742/ajet.4364.",
+      "黄璐, 裴新宁 and 朱莹希 (2020) '在线课程内容质量评价指标体系新探——基于学习者体验和知识付费的视角', 远程教育杂志, 38(1), pp. 104–112."
+    ]
+  },
+  {
+    "point_cn": "课程组织与结构连贯性",
+    "point_en": "Organization and structural coherence",
+    "explanation": "指课程章节安排、知识递进关系、模块衔接和整体逻辑是否清晰。若评论涉及“顺序很乱”“前后重复”“章节安排合理”“结构清楚”“学习路径明确”，就属于这一维度，而不是单纯评价教师讲得好不好。",
+    "references": [
+      "Young, A. and Norgard, C. (2006) 'Assessing the quality of online courses from the students’ perspective', The Internet and Higher Education, 9(2), pp. 107–115. https://doi.org/10.1016/j.iheduc.2006.03.001.",
+      "Marciniak, R. (2018) 'Quality assurance for online higher education programmes: Design and validation of an integrative assessment model applicable to Spanish universities', International Review of Research in Open and Distributed Learning, 19(2), pp. 127–154. https://doi.org/10.19173/irrodl.v19i2.3443.",
+      "李青 and 刘娜 (2015) 'MOOC质量保证体系研究', 开放教育研究, 21(5), pp. 66–73."
+    ]
+  },
+  {
+    "point_cn": "教学清晰度与教师教学能力",
+    "point_en": "Instructional clarity and teaching competence",
+    "explanation": "指教师讲解是否清楚、表达是否易懂、重点是否突出、教学是否有启发性。评论如“老师讲得很清楚”“例子讲不明白”“重点模糊”“听完更 confused”“讲课很有逻辑”，通常都归入这一要点。",
+    "references": [
+      "Marsh, H.W. (1982) 'SEEQ: A reliable, valid, and useful instrument for collecting students’ evaluations of university teaching', British Journal of Educational Psychology, 52(1), pp. 77–95. https://doi.org/10.1111/j.2044-8279.1982.tb02505.x.",
+      "Ramsden, P. (1991) 'A performance indicator of teaching quality in higher education: The Course Experience Questionnaire', Studies in Higher Education, 16(2), pp. 129–150. https://doi.org/10.1080/03075079112331382944.",
+      "杨晓宏, 李运福, 杜华, 杨方琦 and 周效章 (2018) '高校在线开放课程引入及教学质量认定现状调查研究', 电化教育研究, 39(8), pp. 50–58."
+    ]
+  },
+  {
+    "point_cn": "互动与沟通质量",
+    "point_en": "Interaction and communication quality",
+    "explanation": "指师生互动、同伴讨论、问答交流和沟通氛围的质量。评论中出现“老师基本不互动”“讨论区很活跃”“同学之间交流很多”“课堂像单向灌输”“互动能促进理解”，都属于这一类。",
+    "references": [
+      "Young, A. and Norgard, C. (2006) 'Assessing the quality of online courses from the students’ perspective', The Internet and Higher Education, 9(2), pp. 107–115. https://doi.org/10.1016/j.iheduc.2006.03.001.",
+      "魏顺平 and 程罡 (2017) '数据驱动的教育机构在线教学过程评价指标体系构建与应用', 开放教育研究, 23(3), pp. 113–120.",
+      "Trespalacios, J. and Lowenthal, P.R. (2019) 'What do they really like? An investigation of students’ perceptions of their coursework in a fully online educational technology program', Australasian Journal of Educational Technology, 35(5), pp. 60–78. https://doi.org/10.14742/ajet.4364."
+    ]
+  },
+  {
+    "point_cn": "考核设计与公平性",
+    "point_en": "Assessment design and fairness",
+    "explanation": "指作业、考试、测验和评分安排是否合理，是否真正对应课程目标，评分是否公平透明。评论如“考的和讲的不一致”“作业设计很有针对性”“评分随意”“考核方式单一”“平时作业能检验理解”，都应归到这一要点。",
+    "references": [
+      "Ramsden, P. (1991) 'A performance indicator of teaching quality in higher education: The Course Experience Questionnaire', Studies in Higher Education, 16(2), pp. 129–150. https://doi.org/10.1080/03075079112331382944.",
+      "Ralston-Berg, P., Buckenmeyer, J., Barczyk, C. and Hixon, E. (2015) 'Students’ perceptions of online course quality: How do they measure up to the research?', Internet Learning Journal, 4(1), pp. 38–55. https://doi.org/10.18278/il.4.1.2.",
+      "杨晓宏, 李运福, 杜华, 杨方琦 and 周效章 (2018) '高校在线开放课程引入及教学质量认定现状调查研究', 电化教育研究, 39(8), pp. 50–58."
+    ]
+  },
+  {
+    "point_cn": "反馈及时性与有效性",
+    "point_en": "Feedback timeliness and usefulness",
+    "explanation": "指教师对作业、提问和学习问题的回应是否及时，反馈是否具体、有帮助。凡是评论提到“批改很慢”“老师回复特别及时”“反馈很敷衍”“建议很具体”“看完反馈知道如何改进”，都属于这一类。",
+    "references": [
+      "Young, A. and Norgard, C. (2006) 'Assessing the quality of online courses from the students’ perspective', The Internet and Higher Education, 9(2), pp. 107–115. https://doi.org/10.1016/j.iheduc.2006.03.001.",
+      "魏顺平 and 程罡 (2017) '数据驱动的教育机构在线教学过程评价指标体系构建与应用', 开放教育研究, 23(3), pp. 113–120.",
+      "Trespalacios, J. and Lowenthal, P.R. (2019) 'What do they really like? An investigation of students’ perceptions of their coursework in a fully online educational technology program', Australasian Journal of Educational Technology, 35(5), pp. 60–78. https://doi.org/10.14742/ajet.4364."
+    ]
+  },
+  {
+    "point_cn": "学习负担与节奏适切性",
+    "point_en": "Workload and pacing appropriateness",
+    "explanation": "指课程任务量、阅读量、作业密度和教学节奏是否与学生水平相匹配。评论中像“作业太多”“节奏太赶”“每周任务安排合理”“信息量过载”“学习负担适中”，适合放在这一维度，而不是放到考核设计里。",
+    "references": [
+      "Ramsden, P. (1991) 'A performance indicator of teaching quality in higher education: The Course Experience Questionnaire', Studies in Higher Education, 16(2), pp. 129–150. https://doi.org/10.1080/03075079112331382944.",
+      "Paechter, M. and Maier, B. (2010) 'Online or face-to-face? Students’ experiences and preferences in e-learning', The Internet and Higher Education, 13(4), pp. 292–297. https://doi.org/10.1016/j.iheduc.2010.09.004.",
+      "杨晓宏, 李运福, 杜华, 杨方琦 and 周效章 (2018) '高校在线开放课程引入及教学质量认定现状调查研究', 电化教育研究, 39(8), pp. 50–58."
+    ]
+  },
+  {
+    "point_cn": "学习支持与指导",
+    "point_en": "Learning support and guidance",
+    "explanation": "指课程是否提供足够的学习支持，如答疑、学习建议、资源导航、学习提醒和过程性引导。评论如“遇到问题没人管”“老师会告诉你先学什么后学什么”“助教支持很好”“课程给了很多学习建议”，都归入这里。",
+    "references": [
+      "Marciniak, R. (2018) 'Quality assurance for online higher education programmes: Design and validation of an integrative assessment model applicable to Spanish universities', International Review of Research in Open and Distributed Learning, 19(2), pp. 127–154. https://doi.org/10.19173/irrodl.v19i2.3443.",
+      "李青 and 刘娜 (2015) 'MOOC质量保证体系研究', 开放教育研究, 21(5), pp. 66–73.",
+      "魏顺平 and 程罡 (2017) '数据驱动的教育机构在线教学过程评价指标体系构建与应用', 开放教育研究, 23(3), pp. 113–120."
+    ]
+  },
+  {
+    "point_cn": "技术可用性与可达性",
+    "point_en": "Technical usability and accessibility",
+    "explanation": "指平台稳定性、页面导航、视频播放、资源下载、提交作业便利性，以及学生是否容易进入和使用课程。评论中“平台老是卡”“界面很清楚”“视频经常崩”“操作复杂”“手机端体验差”，都应放在这一类，而不是教学质量本身。",
+    "references": [
+      "Young, A. and Norgard, C. (2006) 'Assessing the quality of online courses from the students’ perspective', The Internet and Higher Education, 9(2), pp. 107–115. https://doi.org/10.1016/j.iheduc.2006.03.001.",
+      "Ralston-Berg, P., Buckenmeyer, J., Barczyk, C. and Hixon, E. (2015) 'Students’ perceptions of online course quality: How do they measure up to the research?', Internet Learning Journal, 4(1), pp. 38–55. https://doi.org/10.18278/il.4.1.2.",
+      "李青 and 刘娜 (2015) 'MOOC质量保证体系研究', 开放教育研究, 21(5), pp. 66–73."
+    ]
+  },
+  {
+    "point_cn": "学习参与度与课堂氛围",
+    "point_en": "Learner engagement and classroom climate",
+    "explanation": "指课程是否能调动参与、维持兴趣、营造积极学习氛围。评论如“很容易走神”“课堂氛围好”“越学越有动力”“参与感很强”“上课特别枯燥”，通常放在这一维度，而不是单纯归为互动质量。",
+    "references": [
+      "Marsh, H.W. (1982) 'SEEQ: A reliable, valid, and useful instrument for collecting students’ evaluations of university teaching', British Journal of Educational Psychology, 52(1), pp. 77–95. https://doi.org/10.1111/j.2044-8279.1982.tb02505.x.",
+      "Paechter, M. and Maier, B. (2010) 'Online or face-to-face? Students’ experiences and preferences in e-learning', The Internet and Higher Education, 13(4), pp. 292–297. https://doi.org/10.1016/j.iheduc.2010.09.004.",
+      "杨晓宏, 周海军, 周效章 and 郝照 (2019) '国内在线课程质量认定研究述评', 电化教育研究, 40(6), pp. 50–57."
+    ]
+  },
+  {
+    "point_cn": "实践与应用机会",
+    "point_en": "Practice and application opportunities",
+    "explanation": "指课程是否提供案例、练习、项目、实验或真实任务，让学生把知识转化为能力。评论中若出现“全是理论没有练习”“案例很实用”“项目作业很锻炼人”“缺少动手机会”，更适合放到这一维度，而不是放到教学实施或内容相关性里。",
+    "references": [
+      "Trespalacios, J. and Lowenthal, P.R. (2019) 'What do they really like? An investigation of students’ perceptions of their coursework in a fully online educational technology program', Australasian Journal of Educational Technology, 35(5), pp. 60–78. https://doi.org/10.14742/ajet.4364.",
+      "Paechter, M. and Maier, B. (2010) 'Online or face-to-face? Students’ experiences and preferences in e-learning', The Internet and Higher Education, 13(4), pp. 292–297. https://doi.org/10.1016/j.iheduc.2010.09.004.",
+      "黄璐, 裴新宁 and 朱莹希 (2020) '在线课程内容质量评价指标体系新探——基于学习者体验和知识付费的视角', 远程教育杂志, 38(1), pp. 104–112."
+    ]
+  },
+  {
+    "point_cn": "学习收获与能力发展",
+    "point_en": "Learning gains and capability development",
+    "explanation": "指学生在课程结束后是否真正获得知识、技能、思维能力或综合提升。评论如“学完收获很大”“知识点记不住也不会用”“提升了分析能力”“对我帮助不大”“学到了可迁移的方法”，都属于结果导向的这一要点。",
+    "references": [
+      "Marsh, H.W. (1982) 'SEEQ: A reliable, valid, and useful instrument for collecting students’ evaluations of university teaching', British Journal of Educational Psychology, 52(1), pp. 77–95. https://doi.org/10.1111/j.2044-8279.1982.tb02505.x.",
+      "Ramsden, P. (1991) 'A performance indicator of teaching quality in higher education: The Course Experience Questionnaire', Studies in Higher Education, 16(2), pp. 129–150. https://doi.org/10.1080/03075079112331382944.",
+      "Marciniak, R. (2018) 'Quality assurance for online higher education programmes: Design and validation of an integrative assessment model applicable to Spanish universities', International Review of Research in Open and Distributed Learning, 19(2), pp. 127–154. https://doi.org/10.19173/irrodl.v19i2.3443."
+    ]
+  }
+]

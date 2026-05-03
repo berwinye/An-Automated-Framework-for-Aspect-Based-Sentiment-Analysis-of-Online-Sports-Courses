@@ -1,0 +1,21 @@
+{
+  "filename_stem": "一生的健康锻炼",
+  "total_kept_count": 568,
+  "total_aspect_records": 733,
+  "mark_distribution": {
+    "1": 10,
+    "2": 3,
+    "3": 13,
+    "4": 65,
+    "5": 477
+  },
+  "main_aspect_distribution": {
+    "学习收获与能力发展": 393,
+    "课程内容相关性与实践价值": 201,
+    "教学清晰度与教师教学能力": 84,
+    "课程组织与结构连贯性": 49,
+    "实践与应用机会": 6
+  },
+  "unique_main_aspects": 5,
+  "unique_sub_aspects": 26
+}
